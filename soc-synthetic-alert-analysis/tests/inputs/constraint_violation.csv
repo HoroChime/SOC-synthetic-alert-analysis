@@ -1,0 +1,4 @@
+alert_id,timestamp,asset,event,severity,source
+TEST-0001,2026-01-01T08:00:00Z,LAB-01,health_check,low,lab-service
+TEST-0002,2026-01-01T09:00:00Z,LAB-01,login_failed,critical,lab-gateway
+TEST-0001,2026-01-01T10:00:00Z,LAB-02,policy_denied,low,lab-service

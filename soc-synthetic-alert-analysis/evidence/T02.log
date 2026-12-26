@@ -1,0 +1,4 @@
+$ python src/analyze_alerts.py tests/inputs/empty.csv --out <temp>
+ERROR: input file is empty
+exit_code=1
+files_written=[]

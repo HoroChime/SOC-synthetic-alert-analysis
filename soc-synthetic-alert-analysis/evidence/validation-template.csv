@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"exit 0; 24 valid, 0 rejected",exit 0; valid=24 rejected=0 groups=12; 4 files,PASS,evidence/T01.log
+T02,Missing or empty input,exit 1; 'input file is empty'; no output written,exit 1; ERROR: input file is empty; 0 files,PASS,evidence/T02.log
+T03,Constraint violation,exit 2; 1 valid; bad severity and duplicate ID rejected,exit 2; valid=1 rejected=2 groups=1 / REJECTED line 3: invalid severity: critical / REJECTED line 4: duplicate alert_id: TEST-0001; 4 files,PASS,evidence/T03.log
+T04,Missing field value,"exit 2; row rejected, value not filled in",exit 2; valid=1 rejected=1 groups=1 / REJECTED line 3: missing asset; 4 files,PASS,evidence/T04.log
+T05,Header only,exit 1; 'no records'; no output written,exit 1; ERROR: input file has a header but no records; 0 files,PASS,evidence/T05.log
+T06,Input file not found,exit 1; 'not found'; no output written,exit 1; ERROR: input file not found: tests/inputs/does_not_exist.csv; 0 files,PASS,evidence/T06.log

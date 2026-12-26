@@ -1,0 +1,4 @@
+$ python src/analyze_alerts.py tests/inputs/header_only.csv --out <temp>
+ERROR: input file has a header but no records
+exit_code=1
+files_written=[]

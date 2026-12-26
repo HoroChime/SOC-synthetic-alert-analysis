@@ -1,0 +1,4 @@
+$ python src/analyze_alerts.py tests/inputs/does_not_exist.csv --out <temp>
+ERROR: input file not found: tests/inputs/does_not_exist.csv
+exit_code=1
+files_written=[]

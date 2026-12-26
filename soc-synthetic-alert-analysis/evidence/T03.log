@@ -1,0 +1,6 @@
+$ python src/analyze_alerts.py tests/inputs/constraint_violation.csv --out <temp>
+valid=1 rejected=2 groups=1
+REJECTED line 3: invalid severity: critical
+REJECTED line 4: duplicate alert_id: TEST-0001
+exit_code=2
+files_written=['alert_analysis.md', 'asset_summary.csv', 'grouped_alerts.csv', 'rejected_rows.csv']

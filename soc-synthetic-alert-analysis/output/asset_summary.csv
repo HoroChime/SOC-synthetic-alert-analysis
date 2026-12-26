@@ -1,0 +1,4 @@
+asset,alerts,high,medium,low,health_check,login_failed,policy_denied
+LAB-01,9,3,2,4,6,2,1
+LAB-02,7,2,1,4,1,2,4
+LAB-03,8,1,7,0,3,3,2

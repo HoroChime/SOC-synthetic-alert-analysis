@@ -1,0 +1,4 @@
+$ python src/analyze_alerts.py data/working/practice-data-working.csv --out <temp>
+valid=24 rejected=0 groups=12
+exit_code=0
+files_written=['alert_analysis.md', 'asset_summary.csv', 'grouped_alerts.csv', 'rejected_rows.csv']

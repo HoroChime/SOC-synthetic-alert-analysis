@@ -1,0 +1,5 @@
+$ python src/analyze_alerts.py tests/inputs/missing_value.csv --out <temp>
+valid=1 rejected=1 groups=1
+REJECTED line 3: missing asset
+exit_code=2
+files_written=['alert_analysis.md', 'asset_summary.csv', 'grouped_alerts.csv', 'rejected_rows.csv']
